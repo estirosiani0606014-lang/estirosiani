@@ -1,9 +1,18 @@
 # Klinik Sehat
 
-Halaman login responsif untuk portal layanan klinik, dibuat dengan HTML, CSS, dan JavaScript tanpa dependensi build.
+Halaman login responsif untuk portal layanan klinik, dibuat dengan HTML, CSS, dan JavaScript.
+
+## Menyiapkan Firebase Authentication
+
+1. Buat project di [Firebase Console](https://console.firebase.google.com/) dan daftarkan aplikasi web.
+2. Di **Authentication → Sign-in method**, aktifkan **Email/Password**.
+3. Buat akun pengguna melalui **Authentication → Users → Add user**.
+4. Salin konfigurasi aplikasi web (`apiKey`, `authDomain`, `projectId`, dan `appId`) ke `firebase-config.js`.
+5. Di **Authentication → Settings → Authorized domains**, tambahkan `estirosiani0606014-lang.github.io`.
+6. Commit perubahan `firebase-config.js`; GitHub Pages akan menerbitkan ulang situs.
+
+Konfigurasi Firebase aplikasi web digunakan di sisi browser dan bukan kunci admin. Jangan pernah memasukkan service-account key atau kredensial Admin SDK ke repository. Batasi penggunaan API key melalui Firebase/Google Cloud Console.
 
 ## Menjalankan
 
-Buka `index.html` di browser atau aktifkan GitHub Pages dari branch `main` pada pengaturan repository.
-
-Formulir dan tombol tampilkan password berfungsi di sisi browser. Autentikasi belum terhubung; formulir ini hanya antarmuka demo dan tidak memverifikasi akun.
+Buka situs GitHub Pages atau sajikan file melalui server lokal yang mendukung ES modules. Login menggunakan alamat email dan password pengguna yang telah dibuat di Firebase Authentication. Tautan **Hubungi administrator** membuka halaman Issues repository; jangan kirim password atau data pribadi melalui laporan publik.

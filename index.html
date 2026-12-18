@@ -7,7 +7,7 @@
     <meta name="description" content="Portal layanan Klinik Sehat." />
     <title>Masuk | Klinik Sehat</title>
     <link rel="stylesheet" href="styles.css" />
-    <script src="app.js" defer></script>
+    <script type="module" src="app.js"></script>
   </head>
   <body>
     <main class="page-shell">
@@ -54,8 +54,8 @@
 
           <form id="login-form" novalidate>
             <div class="field-group">
-              <label for="username">Username</label>
-              <input id="username" name="username" type="text" autocomplete="username" placeholder="Masukkan username" required />
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="Masukkan email" required />
             </div>
 
             <div class="field-group">
@@ -66,13 +66,14 @@
               </div>
             </div>
 
-            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+            <p class="form-message" id="form-message" role="alert" aria-live="polite"></p>
             <button class="submit-button" type="submit">Masuk <span aria-hidden="true">→</span></button>
           </form>
 
-          <p class="demo-note"><span aria-hidden="true">ⓘ</span> Halaman demo — autentikasi belum dihubungkan.</p>
+          <p class="demo-note"><span aria-hidden="true">ⓘ</span> Login menggunakan akun Email/Password Firebase Authentication.</p>
           <div class="card-divider"></div>
-          <p class="help-text">Butuh bantuan? <a href="mailto:bantuan@kliniksehat.example">Hubungi administrator</a></p>
+          <p class="help-text">Butuh bantuan? <a href="https://github.com/estirosiani0606014-lang/estirosiani/issues/new" target="_blank" rel="noopener noreferrer">Hubungi administrator</a></p>
+          <p class="help-text privacy-note">Jangan kirim password atau data pribadi melalui laporan publik.</p>
         </div>
         <p class="copyright">© 2026 Klinik Sehat <span>·</span> Portal layanan klinik</p>
       </section>
